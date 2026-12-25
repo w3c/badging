@@ -311,16 +311,16 @@
         <dfn>setAppBadge()</dfn> method
       </h3>
       <p>
-        When the {{NavigatorBadge/setAppBadge()}} method is called, the user
-        agent MUST [=set the application badge=] of [=this=] to value of the
-        |contents:unsigned long long| argument.
+        The {{NavigatorBadge/setAppBadge()}} method steps are to return the result
+        of [=set the application badge|setting the application badge=] of [=this=],
+        passing |contents:unsigned long long| as the optional value if provided.
       </p>
       <h3>
         <dfn>clearAppBadge()</dfn> method
       </h3>
       <p>
-        When the {{NavigatorBadge/clearAppBadge()}} method is called, the user
-        agent MUST [=set the application badge=] of [=this=] to 0.
+        The {{NavigatorBadge/clearAppBadge()}} method steps are to return the
+        result of [=set the application badge|setting the application badge=] of [=this=] to 0.
       </p>
     </section>
     <section data-cite="permissions notifications">
